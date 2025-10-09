@@ -152,7 +152,6 @@
 .text , .col {
     opacity: 0.6;
     font-size: 18px;
-    text-align: center;
     text-shadow: 2px 2px 5px gray;
 }
 
@@ -165,6 +164,7 @@
 .profile img {
     width: 100%;
     margin-top: 10px;
+    border-radius: 75% 75% 0% 0%;
 }
 
 .profile {
@@ -176,5 +176,16 @@
 }
 
 .MyName .col {
-    width: 50%;
+    margin-top: 15%;
+    margin-left: 10px;
+    width: 60%;
+}
+
+.goodAt{
+    width: 100%;
+    text-align: center;
+    padding: 40px;
+    font-size: 24px;
+    letter-spacing: 5px;   
+    opacity: 0.6;
 }
