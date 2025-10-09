@@ -83,6 +83,9 @@
     align-items: center;
     justify-content: center;
 }
+.footerNavBar:hover{
+    opacity: 1;
+}
 
 .buttonTop {
     background-color: #fff;
@@ -149,7 +152,8 @@
     margin-left: 20px;
 }
 
-.text , .col {
+.text,
+.col {
     opacity: 0.6;
     font-size: 18px;
     text-shadow: 2px 2px 5px gray;
@@ -181,11 +185,48 @@
     width: 60%;
 }
 
-.goodAt{
+.goodAt {
     width: 100%;
     text-align: center;
     padding: 40px;
     font-size: 24px;
-    letter-spacing: 5px;   
+    letter-spacing: 5px;
     opacity: 0.6;
+}
+
+.phoorgraphy {
+    font-size: larger;
+    letter-spacing: 3px;
+}
+
+.porsontageParent {
+    height: 50px;
+    width: 100%;
+    margin: 20px;
+    border-right: 1px solid #000;
+    border-radius: 0 25px 25px 0 ;
+}
+
+.chiled {
+    background-color: #080808;
+    color: #fff;
+    height: 100%;
+    border-radius: 0 25px 25px 0 ;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0.6;
+}
+.chiled:hover{
+    opacity: 1;
+}
+
+.porsontageChiled1 {
+    width: 70%;
+}
+.porsontageChiled2 {
+    width: 40%;
+}
+.porsontageChiled3 {
+    width: 50%;
 }
